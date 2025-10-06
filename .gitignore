@@ -60,7 +60,7 @@ sst_*.html
 
 # Data files (large) – ignore NetCDF datasets
 # Remove these lines if you want to version datasets
-dataset/*.nc
+!dataset/*.nc
 
 # Misc
 *.swp
