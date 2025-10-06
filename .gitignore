@@ -1,0 +1,69 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# macOS Finder metadata file
+Icon?
+# Thumbnails
+._*
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Build and packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / IDE
+.vscode/
+.idea/
+
+# Logs / caches
+*.log
+.cache/
+
+# C extensions
+*.so
+*.dylib
+*.dll
+
+# Generated HTML maps (safe to ignore)
+sst_*.html
+
+# Data files (large) – ignore NetCDF datasets
+# Remove these lines if you want to version datasets
+dataset/*.nc
+
+# Misc
+*.swp
+*.swo
+*.tmp
+*.bak
